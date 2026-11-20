@@ -27,8 +27,10 @@ in {
   nixpkgs.config.allowUnfree = true;
 
   programs = {
-    steam.enable = true;
-    steam.gamescopeSession.enable = true;
+    steam = {
+      enable = true;
+      gamescopeSession.enable = true;
+    };
     gamemode.enable = true;
     zsh.enable = true;
     hyprland = {
