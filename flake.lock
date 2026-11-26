@@ -158,11 +158,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795258312,
-        "narHash": "sha256-IEuDsf80ubivfpidbRsIm30HVo7PZIdZt1stRsbaY4Y=",
+        "lastModified": 1795370043,
+        "narHash": "sha256-s/0jq8usZtLVOolYBwmyUmd3JsfAu7w3FU+a0dgMqSY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "94c3211b0ee8ba969a3f12eb4aff8ba0f72971dd",
+        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
         "type": "github"
       },
       "original": {
@@ -187,11 +187,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1794042290,
-        "narHash": "sha256-ziZn2PvCJE5JEEpqTdxXwJpPB+L3YqoCpTAMCzyaP3U=",
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
         "type": "github"
       },
       "original": {
@@ -208,11 +208,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795020228,
-        "narHash": "sha256-L3Yq3czqnLseAMsjk+fr6wnQXaUSHG0cAg+9TOycQHA=",
+        "lastModified": 1795445449,
+        "narHash": "sha256-QrIOPI8t2asUdUs/Xz/XAlg6Z/KRDXR7UfVxxz5LiPc=",
         "ref": "refs/heads/main",
-        "rev": "283085d339434ca1f62f91ce665fd8c72e3bb3fb",
-        "revCount": 55,
+        "rev": "ee2441b70cb1358163e1f4b6f13568f567eccd07",
+        "revCount": 56,
         "type": "git",
         "url": "https://codeberg.org/marcodemayda/nordvpn-nix"
       },
@@ -285,11 +285,11 @@
         "ski": "ski"
       },
       "locked": {
-        "lastModified": 1795293649,
-        "narHash": "sha256-2FMgikjj+BZYDULSsKKIhVyy1zX6dThzpBIlFMxLI5Y=",
+        "lastModified": 1795646010,
+        "narHash": "sha256-6JZZEpCWZHIZLQ1a7WENIuHQeY84rgdca1Kt4LB8OrE=",
         "owner": "ilyamiro",
         "repo": "serpantinum",
-        "rev": "2cce8546bdb1a72c0fd3bea86c82e6a75464f6c4",
+        "rev": "916ec606ebf14aee128b2f1ba2a62f2791b86fbc",
         "type": "github"
       },
       "original": {
@@ -317,11 +317,11 @@
     "ski": {
       "flake": false,
       "locked": {
-        "lastModified": 1794135603,
-        "narHash": "sha256-qiNSb+vTGfmaTW62hgHC+uEj/xWyrbxgNAyObMTgne8=",
+        "lastModified": 1795092052,
+        "narHash": "sha256-qzrhOr4RDBebnc+JF4QjRszlHYxA4vLp2o/7RbMZKwQ=",
         "owner": "ilyamiro",
         "repo": "Ski",
-        "rev": "afff38b542c0dc74d204b275e70a5d0d0a8f5de9",
+        "rev": "d269abcb1ba87ef98467b64c86d07440c9d7a996",
         "type": "github"
       },
       "original": {
