@@ -53,7 +53,10 @@
       enable = true;
       setupOpts = {
         explorer.enabled = true;
-        picker.enabled = true;
+        picker = {
+          enabled = true;
+          sources.explorer.hidden = true;
+        };
       };
     };
 
