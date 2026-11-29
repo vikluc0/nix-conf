@@ -84,6 +84,7 @@ in {
       bedrock-on-linux.packages.${pkgs.stdenv.hostPlatform.system}.default
       thunderbird
       fd
+      baobab
 
       kdePackages.okular
       kdePackages.spectacle
