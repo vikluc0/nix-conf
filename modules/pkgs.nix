@@ -96,6 +96,7 @@ in {
       kdePackages.breeze-gtk
       kdePackages.qtmultimedia
       kdePackages.sddm-kcm
+      kdePackages.kirigami.unwrapped
     ]
     ++ (with pkgs-unstable; [
       (superfile.overrideAttrs (oldAttrs: {
