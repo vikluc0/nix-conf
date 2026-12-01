@@ -11,6 +11,7 @@
     ./modules/users.nix
     ./modules/env.nix
     ./modules/virt.nix
+    ./modules/clamav.nix
   ];
 
   system.stateVersion = "26.05";
