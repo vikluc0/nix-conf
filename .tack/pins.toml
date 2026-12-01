@@ -1,0 +1,62 @@
+# tack pins
+# edit by hand or with tack add / rm / alias
+# nix reads pins.lock.json
+# this file drives tack update
+
+# shorturl schemes
+# scheme rest expands rest into {path}
+[shorturls]
+# gh = "github:{path}"
+
+# all_follow maps input names to the top-level pin they follow
+# opt out per-input with exclude_follow
+[all_follow]
+nixpkgs = "nixpkgs"
+# nixpkgs = ["nixpkgs-stable", "nixpkgs-unstable"]
+
+# inputs.<name> fields
+#   url             required, shorturl ok, ?rev=<sha> pins an exact commit
+#   type            flake (default), fetch, or fixed
+#   flake           legacy false means type = "fetch"
+#   follows         { child = "pin" } override map
+#   exclude_follow  all_follow names to skip
+#   dir             subdir holding flake.nix
+#   submodules      fetch git submodules
+#   unpack          fixed-only tarball or file
+[inputs]
+
+[inputs.nixpkgs]
+url   = "github:NixOS/nixpkgs/nixos-26.05"
+group = "pkgs"
+
+[inputs."nixpkgs-unstable"]
+url            = "github:NixOS/nixpkgs/nixos-unstable"
+exclude_follow = ["nixpkgs"]
+group          = "pkgs"
+
+[inputs."nix-flatpak"]
+url   = "github:gmodena/nix-flatpak"
+group = "pkgs"
+
+[inputs."home-manager"]
+url = "github:nix-community/home-manager/release-26.05"
+
+[inputs."plasma-manager"]
+url     = "github:nix-community/plasma-manager"
+follows = { home-manager = "home-manager" }
+
+[inputs."nixos-splash-plasma6"]
+url = "github:nimrodium/nixos-splash-plasma6"
+
+[inputs.serpantinum]
+url = "github:ilyamiro/serpantinum"
+
+[inputs.nvf]
+url = "github:NotAShelf/nvf"
+
+[inputs.nordvpn]
+url = "git+https://codeberg.org/marcodemayda/nordvpn-nix"
+
+[inputs.bedrock-on-linux]
+url            = "github:Wyze3306/BedrockOnLinux"
+exclude_follow = ["nixpkgs"]

@@ -85,6 +85,7 @@ in {
       thunderbird
       fd
       baobab
+      tack
 
       kdePackages.okular
       kdePackages.spectacle
