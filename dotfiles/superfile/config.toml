@@ -12,13 +12,8 @@
 ###############################################################################
 
 
-editor = "nvim"
-video_player = 'vlc'
-audio_player = 'vlc'
-image_viewer = 'gwenview'
-archive_manager = 'peazip'
+editor     = "nvim"
 dir_editor = "nvim"
-pdf_viewer = "okular"
 
 #-- Auto check for update
 auto_check_update = true
@@ -140,15 +135,15 @@ sidebar_sections = ["home", "pinned", "disks"]
 #-- Border
 # Make sure to add strings that are exactly one character wide!
 # Use ' ' for borderless.
-border_top = '─'
-border_bottom = '─'
-border_left = '│'
-border_right = '│'
-border_top_left = '╭'
-border_top_right = '╮'
-border_bottom_left = '╰'
+border_top          = '─'
+border_bottom       = '─'
+border_left         = '│'
+border_right        = '│'
+border_top_left     = '╭'
+border_top_right    = '╮'
+border_bottom_left  = '╰'
 border_bottom_right = '╯'
-border_middle_left = '├'
+border_middle_left  = '├'
 border_middle_right = '┤'
 
 ###############################################################################
@@ -180,4 +175,24 @@ zoxide_support = true
 #   pdf = "zathura"
 #   conf = "nvim"
 [open_with]
-exe = "wine"
+exe  = "wine"
+mp4  = "vlc"
+mkv  = "vlc"
+avi  = "vlc"
+webm = "vlc"
+mov  = "vlc"
+mp3  = "vlc"
+flac = "vlc"
+wav  = "vlc"
+ogg  = "vlc"
+png  = "gwenview"
+jpg  = "gwenview"
+jpeg = "gwenview"
+gif  = "gwenview"
+webp = "gwenview"
+zip  = "peazip"
+rar  = "peazip"
+7z   = "peazip"
+tar  = "peazip"
+gz   = "peazip"
+pdf  = "okular"
