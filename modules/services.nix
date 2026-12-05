@@ -88,11 +88,7 @@
     };
     tailscale.enable = true;
     gnome.gnome-keyring.enable = true;
-    nordvpn = {
-      users = ["vikluc0"];
-      enable = true;
-      enableGui = true;
-    };
+    nordvpn.enable = true;
   };
 
   hardware.i2c.enable = true;

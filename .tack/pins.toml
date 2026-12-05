@@ -26,7 +26,7 @@ nixpkgs = "nixpkgs"
 [inputs]
 
 [inputs.nixpkgs]
-url   = "github:NixOS/nixpkgs/nixos-26.05"
+url   = "github:NixOS/nixpkgs/nixos-26.11"
 group = "pkgs"
 
 [inputs."nixpkgs-unstable"]
@@ -39,7 +39,7 @@ url   = "github:gmodena/nix-flatpak"
 group = "pkgs"
 
 [inputs."home-manager"]
-url = "github:nix-community/home-manager/release-26.05"
+url = "github:nix-community/home-manager/release-26.11"
 
 [inputs."plasma-manager"]
 url     = "github:nix-community/plasma-manager"
@@ -54,8 +54,8 @@ url = "github:ilyamiro/serpantinum"
 [inputs.nvf]
 url = "github:NotAShelf/nvf"
 
-[inputs.nordvpn]
-url = "git+https://codeberg.org/marcodemayda/nordvpn-nix"
+##[inputs.nordvpn]
+##url = "git+https://codeberg.org/marcodemayda/nordvpn-nix"
 
 [inputs.bedrock-on-linux]
 url            = "github:Wyze3306/BedrockOnLinux"

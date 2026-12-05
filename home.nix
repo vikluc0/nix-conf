@@ -9,7 +9,7 @@
   ];
   home.username = "vikluc0";
   home.homeDirectory = "/home/vikluc0";
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 
   qt = {
     enable = true;
@@ -40,7 +40,6 @@
     "fastfetch".source = ./dotfiles/fastfetch;
     "hypr".source = ./dotfiles/hypr;
     "superfile".source = ./dotfiles/superfile;
-    #   "btop".source = ./dotfiles/btop;
   };
 
   home.activation.removeOldHmBackups = lib.hm.dag.entryBefore ["checkLinkTargets"] ''

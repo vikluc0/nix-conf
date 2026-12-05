@@ -11,9 +11,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
-    "narHash": "sha256-x/SIRUpSU0EhjeubHPUexVVUCHiPXn2sgLF+W106x8M=",
-    "lastModified": 1796054176
+    "rev": "945015d13ccc171a2d58cc5dff9c0ed4331549e1",
+    "narHash": "sha256-vc76y0ChESUL4pTXJ+PNvgVJLDvauOrU27hgawpK3bQ=",
+    "lastModified": 1796442867
   },
   "nix-flatpak": {
     "type": "github",
@@ -35,9 +35,9 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
-    "narHash": "sha256-3bA0YD6HvigPzB3zsjIM2Q7KxflxFDV/+CqQG3n7F08=",
-    "lastModified": 1796214477
+    "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
+    "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
+    "lastModified": 1796288735
   },
   "nixpkgs-unstable": {
     "type": "github",
@@ -46,14 +46,6 @@
     "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
     "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
     "lastModified": 1796087880
-  },
-  "nordvpn": {
-    "type": "git",
-    "url": "https://codeberg.org/marcodemayda/nordvpn-nix",
-    "ref": "HEAD",
-    "rev": "fac4331b62fe17af7326e17676a4e576e9a88a33",
-    "narHash": "sha256-3/ZRRnKiZ6GBOrqIB7jYj6bqgzo7IOSOTmTAIdCmEC8=",
-    "lastModified": 1795789424
   },
   "nvf": {
     "type": "github",
@@ -75,8 +67,8 @@
     "type": "github",
     "owner": "ilyamiro",
     "repo": "serpantinum",
-    "rev": "7a2b78b300735642c0bd3b8c0535825d2e11e498",
-    "narHash": "sha256-Z+/nMjd6T+Kimhp3UEZoTxwX830OHj57u7GwlbC4DRM=",
-    "lastModified": 1796417644
+    "rev": "1dc3b821ad183ceb9cb740eb1bcc202e6dc8a97a",
+    "narHash": "sha256-Qd7MU0Yxk6vl3QRP9p/gMA+KRtKoqyClOzsX6T824jE=",
+    "lastModified": 1796467014
   }
 }
