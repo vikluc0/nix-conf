@@ -86,6 +86,7 @@ in {
       fd
       baobab
       tack
+      pipewire.jack
 
       kdePackages.okular
       kdePackages.spectacle
@@ -131,6 +132,7 @@ in {
   services.flatpak.packages = [
     "org.vinegarhq.Sober"
     "org.gnome.Platform//51"
+    "org.gtk.Gtk3theme.Breeze"
   ];
 
   fonts.packages = with pkgs; [
