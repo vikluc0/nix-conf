@@ -52,7 +52,12 @@
     udisks2.enable = true;
     printing = {
       enable = true;
-      drivers = [pkgs.hplip];
+      drivers = [pkgs.hplipWithPlugin];
+    };
+    avahi = {
+      enable = true;
+      nssmdns4 = true;
+      openFirewall = true;
     };
     blueman.enable = true;
 
@@ -90,7 +95,13 @@
     nordvpn.enable = true;
   };
 
-  hardware.i2c.enable = true;
+  hardware = {
+    i2c.enable = true;
+    sane = {
+      enable = true;
+      extraBackends = [pkgs.hplipWithPlugin pkgs.sane-airscan];
+    };
+  };
 
   networking = {
     networkmanager.enable = true;

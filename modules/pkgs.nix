@@ -87,6 +87,7 @@ in {
       baobab
       tack
       pipewire.jack
+      simple-scan
 
       kdePackages.okular
       kdePackages.spectacle

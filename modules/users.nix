@@ -8,6 +8,8 @@
       "wheel"
       "dialout"
       "nordvpn"
+      "scanner"
+      "lp"
     ];
   };
 }
