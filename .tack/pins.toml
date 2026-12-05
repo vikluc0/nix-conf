@@ -54,9 +54,6 @@ url = "github:ilyamiro/serpantinum"
 [inputs.nvf]
 url = "github:NotAShelf/nvf"
 
-##[inputs.nordvpn]
-##url = "git+https://codeberg.org/marcodemayda/nordvpn-nix"
-
 [inputs.bedrock-on-linux]
 url            = "github:Wyze3306/BedrockOnLinux"
 exclude_follow = ["nixpkgs"]
