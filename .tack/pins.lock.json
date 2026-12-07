@@ -3,17 +3,17 @@
     "type": "github",
     "owner": "Wyze3306",
     "repo": "BedrockOnLinux",
-    "rev": "8ed2e52b03e47b5bed531e3b418102c282efcefd",
-    "narHash": "sha256-P2VhErHenM5PbhA8fioHg5gRqdfQQJ5zh209YQNUxD8=",
-    "lastModified": 1794742073
+    "rev": "2e2ff1b82bb0b642ac42b3f8a2c95e25276235d1",
+    "narHash": "sha256-8SzeSOr/TqPfICWb0XrK2DNBUkZDsjomrTKFSVYevsk=",
+    "lastModified": 1796667694
   },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "945015d13ccc171a2d58cc5dff9c0ed4331549e1",
-    "narHash": "sha256-vc76y0ChESUL4pTXJ+PNvgVJLDvauOrU27hgawpK3bQ=",
-    "lastModified": 1796442867
+    "rev": "5c6bfac978daf0f4a5654229381c03e61343229e",
+    "narHash": "sha256-+nReW9+RcOIYXKHUa+m5IqMbUGK+EZjpd1BUzhmW5b4=",
+    "lastModified": 1796531802
   },
   "nix-flatpak": {
     "type": "github",
@@ -67,8 +67,8 @@
     "type": "github",
     "owner": "ilyamiro",
     "repo": "serpantinum",
-    "rev": "9033d0355bf12d1bfda805ad45cfec5847bc75b4",
-    "narHash": "sha256-V6G1/Oav3YTwfF9QBUX+rM4qVEaknV9EE3tGsyKn61w=",
-    "lastModified": 1796476549
+    "rev": "d0ea569a4b09c8ccb0f3c18c55d32f2821f00a47",
+    "narHash": "sha256-cYleCgQH+8+OJx24ZTk3xiZf6eFVAe3pI3kWB5aBKSE=",
+    "lastModified": 1796660199
   }
 }
