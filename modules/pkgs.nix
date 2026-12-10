@@ -88,6 +88,7 @@ in {
       tack
       pipewire.jack
       simple-scan
+      brightnessctl
 
       kdePackages.okular
       kdePackages.spectacle

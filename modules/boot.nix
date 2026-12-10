@@ -1,4 +1,8 @@
-{pkgs, ...}: {
+{
+  pkgs,
+  config,
+  ...
+}: {
   boot = {
     loader = {
       grub = {
@@ -20,6 +24,7 @@
       "nvidia_drm"
     ];
     kernelParams = ["nvidia-drm.fbdev=1"];
-    kernelModules = ["i2c-dev" "i2c-piix4"];
+    kernelModules = ["i2c-dev" "i2c-piix4" "ddcci" "ddcci_backlight"];
+    extraModulePackages = [config.boot.kernelPackages.ddcci-driver];
   };
 }

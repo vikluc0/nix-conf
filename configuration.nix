@@ -12,6 +12,7 @@
     ./modules/env.nix
     ./modules/virt.nix
     ./modules/clamav.nix
+    ./modules/ddcci-backlight.nix
   ];
 
   system.stateVersion = "26.11";
