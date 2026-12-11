@@ -16,7 +16,7 @@
         efiSysMountPoint = "/boot";
       };
     };
-    kernelPackages = pkgs.linuxPackages;
+    kernelPackages = pkgs.linuxPackages_zen;
     initrd.kernelModules = [
       "nvidia"
       "nvidia_modeset"
