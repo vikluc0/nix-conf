@@ -23,6 +23,19 @@
           cp ${sddmWallpaperFile} $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/${sddmWallpaperName}
         '';
     });
+
+  bedrockOnLinux = bedrock-on-linux.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs (old: {
+    postFixup =
+      (old.postFixup or "")
+      + ''
+        wrapProgram "$out/bin/bedrock-on-linux" \
+          --unset QT_PLUGIN_PATH \
+          --unset QML2_IMPORT_PATH \
+          --unset QTWEBKIT_PLUGIN_PATH \
+          --unset QT_QPA_PLATFORMTHEME \
+          --unset QT_STYLE_OVERRIDE
+      '';
+  });
 in {
   nixpkgs.config.allowUnfree = true;
 
@@ -81,7 +94,7 @@ in {
       chromium
       szyszka
       prismlauncher
-      bedrock-on-linux.packages.${pkgs.stdenv.hostPlatform.system}.default
+      bedrockOnLinux
       thunderbird
       fd
       baobab
