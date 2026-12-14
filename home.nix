@@ -4,7 +4,7 @@
   ...
 }: {
   imports = [
-    ./home-modules/kde.nix
+    ./home-modules/kde/kde.nix
     ./home-modules/home-pkgs.nix
   ];
   home.username = "vikluc0";
