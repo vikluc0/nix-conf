@@ -63,7 +63,6 @@ in {
       nixos-splash-plasma6.packages.${pkgs.stdenv.hostPlatform.system}.default
       gnome-keyring
       waydroid
-      neovim
       wget
       bat
       eza
@@ -73,7 +72,6 @@ in {
       yt-dlp
       peazip
       whatsie
-      libreoffice
       localsend
       ripgrep
       discord
