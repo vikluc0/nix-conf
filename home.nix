@@ -1,7 +1,7 @@
 {lib, ...}: {
   imports = [
     ./home-modules/kde/kde.nix
-    ./home-modules/home-pkgs.nix
+    ./home-modules/pkgs/pkgs.nix
     ./home-modules/theme.nix
   ];
   home.username = "vikluc0";
