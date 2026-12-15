@@ -3,17 +3,17 @@
     "type": "github",
     "owner": "Wyze3306",
     "repo": "BedrockOnLinux",
-    "rev": "07da301c9024b95d70cb4f0f5e5a657d9b5a34e2",
-    "narHash": "sha256-X1210YeWpDxP9Db7AmDTFbC2iAdfQKdQJYaQ6M6v7CU=",
-    "lastModified": 1796915811
+    "rev": "48bb2767d61f41d26e7b6a8be7d57e7f1ed4ddfb",
+    "narHash": "sha256-wi2zzZlb8wQkOs7Y4YoZUL4cpGqvx5EOYRIsd1srjlU=",
+    "lastModified": 1797195489
   },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "2020811f261f0a8257e5da64fcff740fb11e6b2e",
-    "narHash": "sha256-xM7h7yqLkcKaEeRxS8BCQp1h+CJFV/e7UpSgYVuA8jc=",
-    "lastModified": 1796789813
+    "rev": "3be7d9ff828ecc71ea5f1228ccaa235e59c510a0",
+    "narHash": "sha256-zybrwawu3muLEEEariE7Jb8cQQV/UyjmL5q3OzTJVmU=",
+    "lastModified": 1797052598
   },
   "nix-flatpak": {
     "type": "github",
@@ -35,40 +35,40 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
-    "narHash": "sha256-VOpY2+ZkjM73wWLzA8h/wH6K6oCNd0xkPz/pTEQ4uPE=",
-    "lastModified": 1796759870
+    "rev": "58ac2f0e900fb9d4929b18f4e4c5864aeabeb978",
+    "narHash": "sha256-cYyke1a3amlesLdu33moyhg7741pkxk5mSHfta6kYyo=",
+    "lastModified": 1797243615
   },
   "nixpkgs-unstable": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
-    "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
-    "lastModified": 1796840808
+    "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+    "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
+    "lastModified": 1797189117
   },
   "nvf": {
     "type": "github",
     "owner": "NotAShelf",
     "repo": "nvf",
-    "rev": "d12579292f2e25b0ba79a6eba3affb2908f27452",
-    "narHash": "sha256-Y99rNhgGBN58JDW/8FNzTKUqvN5pKpHbyJQJMyA3f1Y=",
-    "lastModified": 1796960008
+    "rev": "d9a575fc2465ee278242cc1a426a9bddb46cd66c",
+    "narHash": "sha256-3Dmidua2s9TIK3s3KPqgClEgpk2yxJX/3nDbtM+xq3o=",
+    "lastModified": 1797273963
   },
   "plasma-manager": {
     "type": "github",
     "owner": "nix-community",
     "repo": "plasma-manager",
-    "rev": "a19a2a029fa180911bd89c554dca1616e10f4c1d",
-    "narHash": "sha256-jZhZkzAwc7f3exzcTDJWP2WCAchCv0iNC3UF/QsahdQ=",
-    "lastModified": 1785762349
+    "rev": "d6a5bbf2124e734318b295fc6ed482611bf210dc",
+    "narHash": "sha256-Z0iM55+w5aV4in4HWxaW59f2GmDpcpD6imwwUJmgbzg=",
+    "lastModified": 1797184887
   },
   "serpantinum": {
     "type": "github",
     "owner": "ilyamiro",
     "repo": "serpantinum",
-    "rev": "f231d6a188322b7948c0927d3fc7cc95719f4eba",
-    "narHash": "sha256-S9HpT0rjsxeGwF9z6rzXEf8KC7KGTBGIcNrIum4Q8Ls=",
-    "lastModified": 1796989449
+    "rev": "38c41759159e835ac39914343722b67262b1f252",
+    "narHash": "sha256-b7ICfFl6VC30pC/J8iyFzVQiURrF6fxBb4dQt2fhK8w=",
+    "lastModified": 1797375400
   }
 }
