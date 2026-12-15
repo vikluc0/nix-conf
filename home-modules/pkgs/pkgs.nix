@@ -16,7 +16,7 @@
     zoxide.enable = true;
     libreoffice = {
       enable = true;
-      package = pkgs.libreoffice-fresh;
+      package = pkgs.libreoffice;
     };
     serpantinum = {
       enable = true;
