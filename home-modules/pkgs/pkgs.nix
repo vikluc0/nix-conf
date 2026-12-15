@@ -14,6 +14,7 @@
   programs = {
     fzf.enable = true;
     zoxide.enable = true;
+    firefox.enable = true;
     libreoffice = {
       enable = true;
       package = pkgs.libreoffice;
