@@ -3,9 +3,9 @@
     "type": "github",
     "owner": "Wyze3306",
     "repo": "BedrockOnLinux",
-    "rev": "2f0ee2f60cd5bf389c1b2ea2a201aff4c43becb2",
-    "narHash": "sha256-PGZjU7emQr5ugNaX6zCkAvuoQ/LbC1mgoamE+22iq7g=",
-    "lastModified": 1797545014
+    "rev": "b1ad99a56a36c11696f06c28f889b8e8a8727378",
+    "narHash": "sha256-k3Tkg+ScJImwjYd0L3FMPQSQbjUGobGKbI5xdBQRJjk=",
+    "lastModified": 1797610794
   },
   "home-manager": {
     "type": "github",
@@ -35,9 +35,9 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "c11a2397baf84ceae79f44c86f57452c4320fde8",
-    "narHash": "sha256-sgUkOj9IvZd3pjXHWrzJ1Q83XkBg/cvjHifiuKSyLLo=",
-    "lastModified": 1797424062
+    "rev": "d33083e70a19ddc785e800fe616d5458c4651efb",
+    "narHash": "sha256-L+QR2/Mrnz3s/osFfYnHwhWvRuLm4gRwi0CdcWtnN8Y=",
+    "lastModified": 1797538450
   },
   "nixpkgs-unstable": {
     "type": "github",
@@ -51,9 +51,9 @@
     "type": "github",
     "owner": "NotAShelf",
     "repo": "nvf",
-    "rev": "c2d5258cae20e5a6f169ada6134254d4e3a1cbf5",
-    "narHash": "sha256-Ry0Lzt7H4LC0WBYsu9+xAKq2ZSNGyxxypvFEzWW+hGU=",
-    "lastModified": 1797539720
+    "rev": "4c963ff4b6daef0ea57fe6a2e10ebc9e5b07e9d6",
+    "narHash": "sha256-FLakDeFqDwIC3eVns09p7IZgRsb3RhBaRRDr1aXnC/s=",
+    "lastModified": 1797563930
   },
   "plasma-manager": {
     "type": "github",
@@ -67,8 +67,8 @@
     "type": "github",
     "owner": "ilyamiro",
     "repo": "serpantinum",
-    "rev": "1ef8f80b86c7c11413aaea291e3cceaefe6d51bf",
-    "narHash": "sha256-+jLHdHhKpX1/EkUgPdHQHpkn+RHtZQwVRjePYk8lrXk=",
-    "lastModified": 1797541273
+    "rev": "1d66ea8a6c1ad083c06436241842225063590608",
+    "narHash": "sha256-W1Wct843WTWYsc4hnJolxuAAYbufMNkg6BiWkb6jZJY=",
+    "lastModified": 1797582425
   }
 }
