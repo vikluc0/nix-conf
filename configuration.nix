@@ -13,6 +13,8 @@
     ./modules/virt.nix
     ./modules/clamav.nix
     ./modules/ddcci-backlight.nix
+    ./modules/exlcude.nix
+    ./modules/bennu.nix
   ];
 
   system.stateVersion = "26.11";
