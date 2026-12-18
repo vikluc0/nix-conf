@@ -1,7 +1,7 @@
 {
   description = "Nixos flake";
 
-  outputs = {...}: let
+  outputs = inputs: let
     pins = import ./.tack;
     inherit
       (pins)
@@ -19,6 +19,7 @@
     nixosConfigurations.VirusPC = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = {
+        inherit inputs;
         inherit nixos-splash-plasma6;
         inherit serpantinum;
         inherit bedrock-on-linux;

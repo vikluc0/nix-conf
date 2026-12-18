@@ -7,6 +7,14 @@
     "narHash": "sha256-k3Tkg+ScJImwjYd0L3FMPQSQbjUGobGKbI5xdBQRJjk=",
     "lastModified": 1797610794
   },
+  "bennu": {
+    "type": "github",
+    "owner": "nsjsv",
+    "repo": "Bennu",
+    "rev": "06515c360ef39ed564f66212f59854ec851a095d",
+    "narHash": "sha256-DCkOzSXQTYqqjx4J0xSB/AZwTqrfVmAuCLBAB7S6wm0=",
+    "lastModified": 1796477919
+  },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
