@@ -88,7 +88,7 @@
       enable = true;
       server.port = 6742;
       motherboard = "amd";
-      startupProfile = "defaut.orp";
+      startupProfile = "defaut";
     };
     tailscale.enable = true;
     gnome.gnome-keyring.enable = true;
