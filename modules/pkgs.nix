@@ -57,6 +57,7 @@ in {
     [
       tailscale
       gparted
+      exfatprogs
       nh
       sddm-astronaut
       hplip
