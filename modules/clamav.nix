@@ -1,4 +1,8 @@
-{pkgs, ...}: let
+{
+  pkgs,
+  lib,
+  ...
+}: let
   user = "vikluc0";
 
   alert = pkgs.writeShellScript "virus-alert" ''
@@ -48,5 +52,10 @@ in {
       Restart = "on-failure";
       RestartSec = 5;
     };
+  };
+
+  systemd.services.clamav-daemon = {
+    after = lib.mkForce [];
+    wants = lib.mkForce [];
   };
 }
