@@ -3,9 +3,9 @@
     "type": "github",
     "owner": "Wyze3306",
     "repo": "BedrockOnLinux",
-    "rev": "07f5c3c2d6e12cdb6a648d671894be0d3a3f6cbb",
-    "narHash": "sha256-7g5N/5KOr8dbTq9V8yJ2byix9ntUQJMKPEq1YZC/ryM=",
-    "lastModified": 1797957834
+    "rev": "bca27fa27fe378d218b3a093a2d78dee4f9555f0",
+    "narHash": "sha256-eXvG6Sa1bVqCUcMr/GzAUgJKqPRPP121DxyDkEHX5lI=",
+    "lastModified": 1798044493
   },
   "home-manager": {
     "type": "github",
@@ -67,8 +67,8 @@
     "type": "github",
     "owner": "ilyamiro",
     "repo": "serpantinum",
-    "rev": "177115c2ef077246d9132a3cedcc9ae822c9ca1b",
-    "narHash": "sha256-TG1IwMuy1f7F8WDvyMA4+vfEM7boiiQsZLuSHvgikuY=",
-    "lastModified": 1798026501
+    "rev": "f21b5b2bf0061fdc76cc0ba0aba154c172dc3d8e",
+    "narHash": "sha256-pLVE/G07iQVNx8YoHr6tk5CUsoF5uyealJUQLFMYU20=",
+    "lastModified": 1798057287
   }
 }
