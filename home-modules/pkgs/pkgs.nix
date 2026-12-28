@@ -22,6 +22,18 @@
     serpantinum = {
       enable = true;
       systemd.enable = false;
+      plugins = {
+        "eclipsefatima.wireless-battery" = {
+          src = pkgs.fetchFromGitHub {
+            owner = "eclipseFATIMA";
+            repo = "serpantinum-wireless-battery";
+            rev = "0075c6f4ca8da95746de7735cb0c3bfb7ee764a3";
+            hash = "sha256-5PPObKuy78vhXx3nGA1SQgyj6wB4BN/L6gsSbbv0QSM=";
+          };
+
+          enable = true;
+        };
+      };
     };
     git = {
       enable = true;
