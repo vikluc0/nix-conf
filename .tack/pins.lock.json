@@ -43,9 +43,9 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "08188e72276848880a783b2a36619fe3766f3173",
-    "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
-    "lastModified": 1798271609
+    "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+    "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
+    "lastModified": 1798465808
   },
   "nvf": {
     "type": "github",
@@ -67,8 +67,8 @@
     "type": "github",
     "owner": "ilyamiro",
     "repo": "serpantinum",
-    "rev": "47b88ebe134fa99f70115a3e3ca97f8d05e46918",
-    "narHash": "sha256-+REno6AQZ49GUELUze9FC3tBffImwQjBzmMU8rkIL70=",
-    "lastModified": 1798479284
+    "rev": "e4e48c9ab4cbd5dc789eb8bc8c5746892e21ca24",
+    "narHash": "sha256-x4uV6GtxYaC2iBULYwod4XATWNP+MrXvTU4FPg6f/aw=",
+    "lastModified": 1798502189
   }
 }
