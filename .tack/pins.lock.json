@@ -3,17 +3,17 @@
     "type": "github",
     "owner": "Wyze3306",
     "repo": "BedrockOnLinux",
-    "rev": "70d8911141878cd53d59f15e4da609ba03b9b2e5",
-    "narHash": "sha256-n0P7D6jAF77MMvSpsEiEDTFI27Csuuqq+u/oP4LGkjM=",
-    "lastModified": 1798464097
+    "rev": "8e1e0fd8246e9bc52c3f9aa21bef58fd3095ba0a",
+    "narHash": "sha256-jnRachDKv7A3CvJWEwFKhnLErBh1N8xuhdD1Y/3EJUY=",
+    "lastModified": 1798559936
   },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "c122f642a321c80f75ddc9d0748c347c5c77b03c",
-    "narHash": "sha256-j0uGuRRORJIchOcBw1/06AR+0T2idoqSL1+RKg534Ok=",
-    "lastModified": 1798379587
+    "rev": "aa0a6b14241f00d344e1a56a9992a61be71b335a",
+    "narHash": "sha256-XPuF1O8pJPhSQf6oWBFROy2AvwzpNk4UUcANKglFFGI=",
+    "lastModified": 1798557078
   },
   "nix-flatpak": {
     "type": "github",
@@ -35,9 +35,9 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "c0e0185d28c3e3e945c9a937dc59cc1f7ea5c684",
-    "narHash": "sha256-QrYslaqZivGIsnmrhSal4Jb/S4zR0DQvNH4F2uDWxG0=",
-    "lastModified": 1798433153
+    "rev": "2b3e32f383b898dd2d63f0133062d3f176925674",
+    "narHash": "sha256-AV/dLwfn0HGrHFC0+CuFF8jTvdygZOooMIMN8dcycwc=",
+    "lastModified": 1798525466
   },
   "nixpkgs-unstable": {
     "type": "github",
@@ -67,8 +67,8 @@
     "type": "github",
     "owner": "ilyamiro",
     "repo": "serpantinum",
-    "rev": "e4e48c9ab4cbd5dc789eb8bc8c5746892e21ca24",
-    "narHash": "sha256-x4uV6GtxYaC2iBULYwod4XATWNP+MrXvTU4FPg6f/aw=",
-    "lastModified": 1798502189
+    "rev": "1fc3d8456e888e6c2cb1bf02647c4e6905cfabec",
+    "narHash": "sha256-QBOddhHX3oQ8JVzco58HJ09yhVZBwcsoG5+y1/A+2UA=",
+    "lastModified": 1798584364
   }
 }
