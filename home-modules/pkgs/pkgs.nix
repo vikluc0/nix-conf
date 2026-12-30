@@ -27,10 +27,18 @@
           src = pkgs.fetchFromGitHub {
             owner = "eclipseFATIMA";
             repo = "serpantinum-wireless-battery";
-            rev = "0075c6f4ca8da95746de7735cb0c3bfb7ee764a3";
+            rev = "713a8103236beee7915d65ece7f5e4b1679b65bb";
             hash = "sha256-5PPObKuy78vhXx3nGA1SQgyj6wB4BN/L6gsSbbv0QSM=";
           };
-
+          enable = true;
+        };
+        "nathant.orbital-weather" = {
+          src = pkgs.fetchFromGitHub {
+            owner = "Nathant16";
+            repo = "serpantinum-orbital-weather";
+            rev = "v1.0.0";
+            hash = "sha256-gIzQ2Gj+xEoTO9YHap4Pkp9MR9eqImyVFG7Dq7XlIRk=";
+          };
           enable = true;
         };
       };
