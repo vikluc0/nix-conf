@@ -27,7 +27,7 @@
           src = pkgs.fetchFromGitHub {
             owner = "eclipseFATIMA";
             repo = "serpantinum-wireless-battery";
-            rev = "713a8103236beee7915d65ece7f5e4b1679b65bb";
+            rev = "v1.2.2";
             hash = "sha256-5PPObKuy78vhXx3nGA1SQgyj6wB4BN/L6gsSbbv0QSM=";
           };
           enable = true;
@@ -36,7 +36,7 @@
           src = pkgs.fetchFromGitHub {
             owner = "Nathant16";
             repo = "serpantinum-orbital-weather";
-            rev = "v1.0.0";
+            rev = "v1.2.2";
             hash = "sha256-gIzQ2Gj+xEoTO9YHap4Pkp9MR9eqImyVFG7Dq7XlIRk=";
           };
           enable = true;
