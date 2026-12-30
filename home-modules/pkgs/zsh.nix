@@ -16,7 +16,7 @@
       rebuild = "sudo nixos-rebuild switch --flake /etc/nixos/#VirusPC";
       update = "TACK_DIR=/etc/nixos/.tack tack update && sudo nixos-rebuild switch --flake /etc/nixos/#VirusPC && flatpak update";
       bios-update = "sudo fwupdmgr refresh && sudo fwupdmgr update";
-      nix-clean = "nh clean all --keep 5";
+      nix-clean = "nh clean all --keep 5 && nix-collect-garbage";
       ls = "ls --color=auto";
       eza = "eza --color=auto -a --icons=always --group-directories-first";
       ezal = "eza --color=auto -lah --icons=always --git";
